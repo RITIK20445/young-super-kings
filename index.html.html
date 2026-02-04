@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Young Super Kings | YSK</title>
+  <style>
+    :root {
+      --dark-blue: #0b1c3d;
+      --yellow: #f5c400;
+      --white: #ffffff;
+      --light-gray: #e6e6e6;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: var(--dark-blue);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--dark-blue), #132f6b);
+      padding: 30px 20px;
+      text-align: center;
+      border-bottom: 4px solid var(--yellow);
+    }
+
+    header h1 {
+      color: var(--yellow);
+      font-size: 2.8rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      color: var(--light-gray);
+      margin-top: 5px;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      background: var(--yellow);
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: var(--dark-blue);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--yellow);
+      margin-bottom: 20px;
+      border-left: 6px solid var(--yellow);
+      padding-left: 12px;
+      font-size: 2rem;
+    }
+
+    .card {
+      background: #11285a;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .highlight {
+      color: var(--yellow);
+      font-weight: bold;
+    }
+
+    footer {
+      background: #08142c;
+      text-align: center;
+      padding: 20px;
+      border-top: 3px solid var(--yellow);
+      font-size: 0.9rem;
+      color: var(--light-gray);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>YOUNG SUPER KINGS</h1>
+    <p>Official Cricket Team Website</p>
+  </header>
+
+  <nav>
+    <a href="#captain">Captain</a>
+    <a href="#vicecaptain">Vice Captain</a>
+    <a href="#players">Players</a>
+    <a href="#tasks">Team Tasks</a>
+    <a href="#jersey">Jersey</a>
+  </nav>
+
+  <section id="captain">
+    <h2>Captain's Corner</h2>
+    <div class="card">
+      <p><span class="highlight">Captain:</span> Ritik Kumar Singh</p>
+      <p>Leading Young Super Kings with discipline, confidence, and winning mindset.</p>
+    </div>
+  </section>
+
+  <section id="vicecaptain">
+    <h2>Vice Captain Corner</h2>
+    <div class="card">
+      <p><span class="highlight">Vice Captain:</span> Vivek Sharma</p>
+      <p>A strong pillar of the team, guiding players on and off the field.</p>
+    </div>
+  </section>
+
+  <section id="players">
+    <h2>Team Squad (15 Players)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Batsmen</h3>
+        <ul>
+          <li>Vivek Sharma</li>
+          <li>Aryan</li>
+          <li>Golu</li>
+          <li>Soham</li>
+          <li>Jhogi</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Bowlers</h3>
+        <ul>
+          <li>Gautam</li>
+          <li>Hardik</li>
+          <li>Haaroon</li>
+          <li>Diljeet</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>All Rounders</h3>
+        <ul>
+          <li>Aarav</li>
+          <li>Ishitav</li>
+          <li>Lalit</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Wicket Keeper</h3>
+        <ul>
+          <li>Ritik Kumar Singh</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="tasks">
+    <h2>Team Activities</h2>
+    <div class="grid">
+      <div class="card">Team Meeting</div>
+      <div class="card">YSK Moments</div>
+      <div class="card">Captain's Talk</div>
+    </div>
+  </section>
+
+  <section id="jersey">
+    <h2>Team Jersey</h2>
+    <div class="card">
+      <p>The Young Super Kings jersey represents a <span class="highlight">professional franchise identity</span> with a bold combination of dark blue and yellow.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Young Super Kings Cricket Team. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
